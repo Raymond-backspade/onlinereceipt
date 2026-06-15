@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Orders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="order-form-container">
+        <!-- Top Instruction Header -->
+        <header class="instruction-header">
+            Please review orders information below. Click Edit to change this record, click Delete to delete the record, or click Cancel/Close to return back.
+        </header>
+
+        <!-- Main Form Toolbar -->
+        <div class="toolbar top-toolbar">
+            <div class="toolbar-left">
+                <button class="btn btn-icon"><span class="icon">📄</span> New Orders</button>
+                <button class="btn dropdown-btn">Actions <span class="arrow">▼</span></button>
+            </div>
+            <div class="toolbar-right">
+                <label>View:</label>
+                <select class="view-select">
+                    <option>Review Orders</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Sticky Action Buttons Row -->
+        <div class="action-row">
+            <div class="nav-arrows">
+                <button class="arrow-btn">▲</button>
+                <button class="arrow-btn">▼</button>
+            </div>
+            <div class="action-buttons">
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
+                <button class="btn">Close</button>
+            </div>
+        </div>
+
+        <!-- Customer & Order Information Fields Section -->
+        <main class="info-grid">
+            <div class="info-column">
+                <div class="info-group">
+                    <label>Customer:</label>
+                    <div class="value link-value">Richter Supermarkt <span class="icon-link">➔</span></div>
+                </div>
+                <div class="info-group">
+                    <label>Employee:</label>
+                    <div class="value link-value">Callahan <span class="icon-link">➔</span></div>
+                </div>
+                <div class="info-group">
+                    <label>Order Date:</label>
+                    <div class="value">5/6/1998</div>
+                </div>
+                <div class="info-group">
+                    <label>Required Date:</label>
+                    <div class="value">6/3/1998</div>
+                </div>
+                <div class="info-group">
+                    <label>Shipped Date:</label>
+                    <div class="value text-muted">N/A</div>
+                </div>
+            </div>
+
+            <div class="info-column">
+                <div class="info-group">
+                    <label>Address:</label>
+                    <div class="value">Starenweg 5</div>
+                </div>
+                <div class="info-group">
+                    <label>City:</label>
+                    <div class="value">Genève</div>
+                </div>
+                <div class="info-group">
+                    <label>Region:</label>
+                    <div class="value text-muted">N/A</div>
+                </div>
+                <div class="info-group">
+                    <label>Postal Code:</label>
+                    <div class="value">1204</div>
+                </div>
+                <div class="info-group">
+                    <label>Ship Country:</label>
+                    <div class="value">Switzerland</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Embedded Details Data Grid Container -->
+        <section class="details-grid-container">
+            <!-- Grid Action Toolbar -->
+            <div class="grid-toolbar">
+                <div class="search-box">
+                    <span class="arrow-down">▼</span>
+                    <input type="text" placeholder="Quick Find">
+                    <span class="search-icon">🔍</span>
+                </div>
+                <button class="btn btn-icon"><span class="icon">📄</span> New Order Details</button>
+                <button class="btn dropdown-btn">Actions <span class="arrow">▼</span></button>
+            </div>
+
+            <!-- Product Items Table -->
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th class="num">Unit Price</th>
+                            <th class="num">Quantity</th>
+                            <th class="num">Discount</th>
+                            <th>Product Category Name</th>
+                            <th>Product Supplier Company Name</th>
+                            <th class="num">Extended Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="link-cell">Chang</td>
+                            <td class="num">$19.00</td>
+                            <td class="num">10</td>
+                            <td class="num">15.00 %</td>
+                            <td>Beverages</td>
+                            <td class="link-cell">Exotic Liquids</td>
+                            <td class="num">$161.50</td>
+                        </tr>
+                        <tr>
+                            <td class="link-cell">Spegesild</td>
+                            <td class="num">$12.00</td>
+                            <td class="num">30</td>
+                            <td class="num">15.00 %</td>
+                            <td>Seafood</td>
+                            <td class="link-cell">Lyngbysild</td>
+                            <td class="num">$306.00</td>
+                        </tr>
+                        <tr>
+                            <td class="link-cell">Lakkalikööri</td>
+                            <td class="num">$18.00</td>
+                            <td class="num">2</td>
+                            <td class="num">15.00 %</td>
+                            <td>Beverages</td>
+                            <td class="link-cell">Karkki Oy</td>
+                            <td class="num">$30.60</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr class="summary-row">
+                            <td></td>
+                            <td class="num">Avg: $16.33</td>
+                            <td class="num">Sum: 42</td>
+                            <td class="num">Avg: 15.00 %</td>
+                            <td></td>
+                            <td></td>
+                            <td class="num summary-total">Sum: $498.10</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- Shipping and Financial Summary Footer Information -->
+        <footer class="footer-summary">
+            <div class="shipping-info">
+                <div class="info-group">
+                    <label>Ship Name:</label>
+                    <div class="value">Richter Supermarkt</div>
+                </div>
+                <div class="info-group">
+                    <label>Ship Via:</label>
+                    <div class="value link-value">United Package <span class="icon-link">➔</span></div>
+                </div>
+            </div>
+            <div class="financial-totals">
+                <div class="total-row">
+                    <span class="total-label">Subtotal:</span>
+                    <span class="total-val">$498.10</span>
+                </div>
+                <div class="total-row">
+                    <span class="total-label">Freight:</span>
+                    <span class="total-val">$6.19</span>
+                </div>
+                <div class="total-row grand-total">
+                    <span class="total-label">Total:</span>
+                    <span class="total-val">$504.29</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bottom Actions Row Duplicate -->
+        <div class="action-row bottom-action-row">
+            <div class="nav-arrows">
+                <button class="arrow-btn">▲</button>
+                <button class="arrow-btn">▼</button>
+            </div>
+            <div class="action-buttons">
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
+                <button class="btn">Close</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

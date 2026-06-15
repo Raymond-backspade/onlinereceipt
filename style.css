@@ -1,0 +1,328 @@
+/* Universal Base Reset Styling Rules */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Tahoma, sans-serif;
+    font-size: 13px;
+    color: #333;
+}
+
+body {
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+/* Master Form Outer Wrapper Container */
+.order-form-container {
+    max-width: 950px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #c5c5c5;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* Document Top Alert Notice Banner */
+.instruction-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dcdcdc;
+    padding: 10px 12px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Dynamic Core Action/Menu Toolbars */
+.toolbar {
+    background: linear-gradient(to bottom, #ffffff, #eaeaea);
+    border-bottom: 1px solid #cbcbcb;
+    padding: 6px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toolbar-left, .grid-toolbar {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.toolbar-right label {
+    font-weight: normal;
+    color: #555;
+}
+
+.view-select {
+    padding: 2px 4px;
+    border: 1px solid #a0a0a0;
+    font-weight: bold;
+    background-color: #fff;
+}
+
+/* Layout Core Control Buttons styling */
+.btn {
+    background: linear-gradient(to bottom, #ffffff, #f1f1f1);
+    border: 1px solid #b5b5b5;
+    border-radius: 3px;
+    padding: 4px 14px;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.btn:hover {
+    background: #f5f5f5;
+    border-color: #999;
+}
+
+.dropdown-btn .arrow {
+    font-size: 9px;
+    color: #777;
+    margin-left: 4px;
+}
+
+/* Action Control Strip Bar Interface */
+.action-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: #ffffff;
+}
+
+.bottom-action-row {
+    border-top: 1px solid #dcdcdc;
+}
+
+.nav-arrows {
+    display: flex;
+    gap: 4px;
+}
+
+.arrow-btn {
+    background: none;
+    border: none;
+    color: #4b62af;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 2px 6px;
+}
+
+.arrow-btn:hover {
+    background-color: #eee;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.action-buttons .btn {
+    min-width: 75px;
+}
+
+/* Standard Field Key-Value Input Grid Columns */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 15px 25px 25px 25px;
+}
+
+.info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-group {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+}
+
+.info-group label {
+    font-weight: bold;
+    color: #222;
+}
+
+.info-group .value {
+    color: #111;
+}
+
+.text-muted {
+    color: #888 !important;
+}
+
+/* Links Text Element Visual Highlights */
+.link-value {
+    color: #3b5998;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icon-link {
+    font-size: 11px;
+    color: #888;
+    background: #eee;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Data Table Container and Control Elements */
+.details-grid-container {
+    margin: 10px 12px;
+    border: 1px solid #b8b8b8;
+    background-color: #ffffff;
+}
+
+.grid-toolbar {
+    background: linear-gradient(to bottom, #ffffff, #f0f0f0);
+    border-bottom: 1px solid #b8b8b8;
+    padding: 4px 8px;
+    gap: 10px;
+}
+
+/* Search bar control widget design styling */
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #a0a0a0;
+    background-color: #fff;
+    padding: 2px 5px;
+    min-width: 180px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0 4px;
+    font-style: italic;
+    color: #666;
+}
+
+.arrow-down {
+    font-size: 8px;
+    color: #666;
+    cursor: pointer;
+}
+
+.search-icon {
+    font-size: 11px;
+    color: #666;
+}
+
+/* Structured Elements Tabular Styling Framework */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #ffffff;
+    border-bottom: 1px solid #c5c5c5;
+    color: #555;
+    font-weight: normal;
+    padding: 6px 8px;
+}
+
+.data-table td {
+    padding: 8px;
+    border-bottom: 1px solid #f0f0f0;
+    color: #222;
+}
+
+.data-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.link-cell {
+    color: #1a0dab;
+    cursor: pointer;
+}
+
+.link-cell:hover {
+    text-decoration: underline;
+}
+
+.num {
+    text-align: right;
+}
+
+/* Calculations Metrics Footer Columns Breakdown */
+.summary-row td {
+    border-top: 1px dashed #ababab;
+    border-bottom: 1px dashed #ababab;
+    background-color: #fafafa;
+    color: #555;
+    font-weight: normal;
+    padding: 6px 8px;
+}
+
+.summary-total {
+    font-weight: bold !important;
+    color: #000 !important;
+}
+
+/* Form End Metric Calculation Rows Breakdown */
+.footer-summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    align-items: flex-start;
+}
+
+.shipping-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 45%;
+}
+
+.financial-totals {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 30%;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 2px 0;
+}
+
+.total-label {
+    font-weight: bold;
+    color: #333;
+    text-align: right;
+    width: 60%;
+}
+
+.total-val {
+    text-align: right;
+    width: 40%;
+}
+
+.grand-total * {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+}
